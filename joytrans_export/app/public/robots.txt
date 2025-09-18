@@ -1,0 +1,17 @@
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://joytrans.com/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /dashboard/
+
+# Allow translation pages
+Allow: /translate/
+Allow: /industries/
+Allow: /languages/

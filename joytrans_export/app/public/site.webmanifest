@@ -1,0 +1,17 @@
+
+{
+  "name": "JoyTrans - Professional Translation Services",
+  "short_name": "JoyTrans",
+  "description": "AI-powered translation services with human verification in 150+ languages",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/images/joytrans-logo.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}
